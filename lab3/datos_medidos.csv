@@ -1,0 +1,30 @@
+﻿etapa,tabla_origen,condicion,variable,punto_medicion,valor_medido,unidad,valor_nominal,valor_esperado,rango_aceptable_min,rango_aceptable_max,observaciones
+General,Tabla 1,,Resistencia R1,Divisor de la celda simulada,9890,ohm,10000,,,,Ubicación: Divisor de la celda simulada. Valor nominal expresado en ohmios.
+General,Tabla 1,,Resistencia R2,Divisor de la celda simulada,179.4,ohm,180,,,,Ubicación: Divisor de la celda simulada. Valor nominal expresado en ohmios.
+General,Tabla 1,,Resistencia Rg,Amplificador,972,ohm,1000,,,,Ubicación: Amplificador. Valor nominal expresado en ohmios.
+General,Tabla 1,,Resistencia Rf1,Amplificador,9790,ohm,10000,,,,Ubicación: Amplificador. Valor nominal expresado en ohmios.
+General,Tabla 1,,Resistencia Rf2,Amplificador,9690,ohm,10000,,,,Ubicación: Amplificador. Valor nominal expresado en ohmios.
+Etapa A - Celda simulada,Tabla 2,Todas,V0,3V3 respecto a GND,3.344,V,,,,,Medición común para la etapa A.
+Etapa A - Celda simulada,Tabla 2,f0,Código DAC,Comando,0,cuentas,,,,,Código enviado por el programa simulador_o2.ino.
+Etapa A - Celda simulada,Tabla 2,f0,V1,GPIO25,0.079,V,,0.0,,,La guía indica que V1 esperado fue calculado usando V0 = 3.30 V.
+Etapa A - Celda simulada,Tabla 2,f0,TP1,Nodo TP1,2,mV,,0.0,,,Rango aceptable no especificado para f0.
+Etapa A - Celda simulada,Tabla 2,f21,Código DAC,Comando,44,cuentas,,,,,Código enviado por el programa simulador_o2.ino.
+Etapa A - Celda simulada,Tabla 2,f21,V1,GPIO25,0.603,V,,0.569,,,La guía indica que V1 esperado fue calculado usando V0 = 3.30 V.
+Etapa A - Celda simulada,Tabla 2,f21,TP1,Nodo TP1,12,mV,,10.0,9.0,11.0,
+Etapa A - Celda simulada,Tabla 2,f50,Código DAC,Comando,104,cuentas,,,,,Código enviado por el programa simulador_o2.ino.
+Etapa A - Celda simulada,Tabla 2,f50,V1,GPIO25,1.342,V,,1.346,,,La guía indica que V1 esperado fue calculado usando V0 = 3.30 V.
+Etapa A - Celda simulada,Tabla 2,f50,TP1,Nodo TP1,25,mV,,23.8,21.4,26.2,
+Etapa A - Celda simulada,Tabla 2,f100,Código DAC,Comando,208,cuentas,,,,,Código enviado por el programa simulador_o2.ino.
+Etapa A - Celda simulada,Tabla 2,f100,V1,GPIO25,2.63,V,,2.692,,,La guía indica que V1 esperado fue calculado usando V0 = 3.30 V.
+Etapa A - Celda simulada,Tabla 2,f100,TP1,Nodo TP1,49,mV,,47.6,42.9,52.4,
+Etapa B - Amplificador,Tabla 3,,Alimentación positiva,Pin 4,11.99,V,,12.0,,,Alimentación positiva del TL084N.
+Etapa B - Amplificador,Tabla 3,,Alimentación negativa,Pin 11,-11.98,V,,-12.0,,,Alimentación negativa del TL084N.
+Etapa B - Amplificador,Tabla 3,,Offset con entrada a GND,TP2,-0.05,V,,,-0.35,0.35,Offset medido con el puente entre la entrada no inversora y GND.
+Etapa B - Amplificador,Tabla 4,f0,TP1,Entrada del amplificador,1,mV,,,,,Medición repetida durante la Etapa B; no reemplaza el TP1 de la Tabla 2.
+Etapa B - Amplificador,Tabla 4,f0,TP2,Salida del amplificador,-0.019,V,,0.0,,,"TP2 ideal indicado en la guía, sin offset y usando el valor de celda de diseño."
+Etapa B - Amplificador,Tabla 4,f21,TP1,Entrada del amplificador,11,mV,,,,,Medición repetida durante la Etapa B; no reemplaza el TP1 de la Tabla 2.
+Etapa B - Amplificador,Tabla 4,f21,TP2,Salida del amplificador,0.16,V,,0.21,,,"TP2 ideal indicado en la guía, sin offset y usando el valor de celda de diseño."
+Etapa B - Amplificador,Tabla 4,f50,TP1,Entrada del amplificador,24,mV,,,,,Medición repetida durante la Etapa B; no reemplaza el TP1 de la Tabla 2.
+Etapa B - Amplificador,Tabla 4,f50,TP2,Salida del amplificador,0.426,V,,0.5,,,"TP2 ideal indicado en la guía, sin offset y usando el valor de celda de diseño."
+Etapa B - Amplificador,Tabla 4,f100,TP1,Entrada del amplificador,47,mV,,,,,Medición repetida durante la Etapa B; no reemplaza el TP1 de la Tabla 2.
+Etapa B - Amplificador,Tabla 4,f100,TP2,Salida del amplificador,0.878,V,,1.0,,,"TP2 ideal indicado en la guía, sin offset y usando el valor de celda de diseño."
